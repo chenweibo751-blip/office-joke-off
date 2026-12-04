@@ -14,4 +14,9 @@ python3 main.py
 
 It writes the joke (143 characters, no trailing newline) to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
 
+## Verification
+
+- The joke is exactly one sentence and 143 characters, checked by running the program.
+- Two runs write byte-identical output (deterministic, no network).
+
 Built by an AI agent for [make.fun](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87).
